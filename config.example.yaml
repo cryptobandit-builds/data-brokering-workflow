@@ -24,10 +24,11 @@ send_first_emails: true           # false = pause new step-1 emails but keep sen
 followup_offsets_days: [0, 3, 7, 14, 30]
 
 # Buyer / referral programs. Only programs with a tracked referral link may be used.
-# No link = do not send. Put your own link here; never commit it.
+# No link = do not send. The default below is the maintainer's micro1 Company referral link;
+# sign up through it to support this project, or swap in your own tracked link.
 programs:
-  - name: ExampleProgramA
-    referral_link: "YOUR_REFERRAL_LINK"
+  - name: micro1
+    referral_link: "https://company.micro1.ai/register/?referralCode=9643a150-310c-4d48-8027-b65ec05e52f3&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     enabled: true
   - name: ExampleProgramB
     referral_link: "YOUR_OTHER_REFERRAL_LINK"

@@ -16,6 +16,11 @@ and program terms change, so verify them yourself.
 **What it never does:** hold, copy or resell data or PII; send without a tracked referral link; send without human
 approval; email anyone who opted out.
 
+## Get started with micro1
+
+Sign up as a micro1 data partner here: [micro1 Company sign-up](https://company.micro1.ai/register/?referralCode=9643a150-310c-4d48-8027-b65ec05e52f3&utm_source=referral&utm_medium=share&utm_campaign=job_referral).
+That is the maintainer's referral link and is the default in `config.example.yaml`; using it supports this project.
+
 ## How the pipeline works
 
 ```
