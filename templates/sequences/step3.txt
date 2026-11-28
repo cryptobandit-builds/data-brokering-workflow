@@ -1,0 +1,9 @@
+Subject: how it works
+
+Hello {company} team,
+
+How it works: 1. You fill out {program}'s short form. 2. They ask what you have and how many years. 3. You choose what is in and out, and customer names and details are stripped. 4. Nothing moves until you sign.
+
+Form: {referral_link}
+
+{signoff}

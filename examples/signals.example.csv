@@ -1,0 +1,8 @@
+company,tier,signal,family,desk_low,desk_high,source_url,date_checked,owner_confirmed,offshore,short_history,excluded_industry,few_tools
+Sample Field Services LLC,A,owner reply,owner,24,26,owner reply (example),2027-01-02,yes,no,no,no,no
+Demo Managed IT Inc.,B,vendor case study,vendor,22,30,https://vendor.example.com/case-study,2027-01-02,no,no,no,no,no
+Demo Managed IT Inc.,B,job ads naming stack,jobs,20,28,https://jobs.example.com/demo-it,2027-01-02,no,no,no,no,no
+Demo Managed IT Inc.,A,team page,team,21,21,https://demo-it.example.com/team,2027-01-02,no,no,no,no,no
+Fictional Mechanical Co.,B,registry ceiling,registry,20,60,https://registry.example.com/f,2027-01-02,no,no,no,no,no
+Tiny Example Shop,A,team page,team,3,4,https://tiny.example.com/team,2027-01-02,no,no,no,no,no
+Offshore Example Ltd,A,team page,team,40,45,https://offshore.example.com/team,2027-01-02,no,yes,no,no,no

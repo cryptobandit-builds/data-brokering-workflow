@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.*
+!.env.example
+config.yaml
+secrets/
+*.pem
+*.key
+
+# Working data: never commit real leads, queues, logs or suppression lists
+data/
+*.csv
+!examples/*.csv
+*.json
+!examples/*.json
+*.out
+bak_*/
+bak_*
+*.bak
+*.bak_*
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/

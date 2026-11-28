@@ -1,0 +1,6 @@
+{"messages": [
+ {"timestamp": "2027-01-05T15:00:00.000Z", "inbox": "inbox1@example.com", "from": "Owner <owner@optout.example.com>", "subject": "Re: Optout Example LLC's old records", "preview": "Please remove me from your list and do not email again.", "message_id": "msg-example-1"},
+ {"timestamp": "2027-01-05T15:10:00.000Z", "inbox": "inbox2@example.com", "from": "Office <hello@demo-it.example.com>", "subject": "Automatic reply: Demo Managed IT's old records", "preview": "I am out of the office until Monday.", "message_id": "msg-example-2"},
+ {"timestamp": "2027-01-05T15:20:00.000Z", "inbox": "inbox1@example.com", "from": "Mail Delivery Subsystem <mailer-daemon@mail.example.net>", "subject": "Delivery Status Notification (Failure)", "preview": "Your message to office@sample-field.example.com could not be delivered.", "message_id": "msg-example-3"},
+ {"timestamp": "2027-01-05T15:30:00.000Z", "inbox": "inbox3@example.com", "from": "Pat <contact@placeholder-advisory.example.com>", "subject": "Re: Placeholder Advisory's old records", "preview": "Interesting. How does this work and who pays for it?", "message_id": "msg-example-4"}
+]}

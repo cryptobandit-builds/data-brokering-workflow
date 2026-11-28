@@ -1,0 +1,11 @@
+Subject: {company_poss} old records
+
+Hello {company} team,
+
+You are not a tech company. You just have years of {records} from running a real {label} business.
+
+Companies that build AI models pay to license copies of records like that. You keep your company and the originals. The buyer takes a cleaned-up copy under a written license.
+
+If you want to see whether {company} fits, {program} has a short check: {referral_link}
+
+{signoff}

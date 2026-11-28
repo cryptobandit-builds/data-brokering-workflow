@@ -1,0 +1,9 @@
+company,niche,city_state,website,size_band,contact_role,contact_email,contact_source,email_status,mx_host,matched_program,hc_verdict
+"Sample Field Services, LLC",field service,"Exampleville, ST",sample-field.example.com,51-200,general business inbox,office@sample-field.example.com,published on own site (example),MX valid,google,ExampleProgramA,QUALIFIED
+"Demo Managed IT Inc.",managed it,"Testburg, ST",demo-it.example.com,51-200,general business inbox,hello@demo-it.example.com,published on own site (example),MX valid,microsoft,ExampleProgramA,QUALIFIED
+"Placeholder Advisory Group, PLLC",professional services,"Sampleton, ST",placeholder-advisory.example.com,51-200,general business inbox,contact@placeholder-advisory.example.com,published on own site (example),MX valid,google,ExampleProgramA,QUALIFIED
+"Fictional Mechanical Co.",field service,"Mockville, ST",fictional-mech.example.com,51-200,general business inbox,info@fictional-mech.example.com,published on own site (example),MX valid,google,ExampleProgramA,UNCERTAIN
+"Gateway Test Corp",field service,"Mockville, ST",gateway-test.example.com,51-200,general business inbox,info@gateway-test.example.com,published on own site (example),MX valid,mimecast,ExampleProgramA,QUALIFIED
+"Support Desk Example Inc",managed it,"Testburg, ST",support-desk.example.com,51-200,support inbox,support@support-desk.example.com,published on own site (example),MX valid,google,ExampleProgramA,QUALIFIED
+"Optout Example LLC",field service,"Sampleton, ST",optout.example.com,51-200,general business inbox,owner@optout.example.com,published on own site (example),MX valid,google,ExampleProgramA,QUALIFIED
+"No Link Example LLC",field service,"Sampleton, ST",nolink.example.com,51-200,general business inbox,info@nolink.example.com,published on own site (example),MX valid,google,ExampleProgramB,QUALIFIED

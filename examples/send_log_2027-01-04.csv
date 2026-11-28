@@ -1,0 +1,5 @@
+sent_at,lead,email,inbox,step,subject,program,status,message_id,thread_id,verified_to
+2027-01-04T09:00:01-07:00,"Sample Field Services, LLC",office@sample-field.example.com,inbox1@example.com,1,Sample Field Services's old records,ExampleProgramA,SENT,msg-a,thr-a,office@sample-field.example.com
+2027-01-04T09:00:05-07:00,"Demo Managed IT Inc.",hello@demo-it.example.com,inbox2@example.com,1,Demo Managed IT's old records,ExampleProgramA,SENT,msg-b,thr-b,hello@demo-it.example.com
+2027-01-04T09:00:09-07:00,"Placeholder Advisory Group, PLLC",contact@placeholder-advisory.example.com,inbox3@example.com,1,Placeholder Advisory Group's old records,ExampleProgramA,SENT,msg-c,thr-c,contact@placeholder-advisory.example.com
+2027-01-04T09:00:13-07:00,"Sample Field Services, LLC",office@sample-field.example.com,inbox1@example.com,2,Re: Sample Field Services's old records,ExampleProgramA,SENT,msg-d,thr-a,office@sample-field.example.com

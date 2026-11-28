@@ -1,0 +1,7 @@
+Subject: last one from us
+
+Hello {company} team,
+
+We will stop here. If {company_poss} records are ever worth a look, the link stays open: {referral_link}
+
+{signoff}

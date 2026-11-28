@@ -1,0 +1,68 @@
+# Copy to config.yaml (git-ignored) and edit. Every value below is a placeholder.
+
+sender:
+  display_name: "YOUR_BRAND Partners"            # From-name shown to recipients
+  signoff: "The YOUR_BRAND Partners team"
+  # CAN-SPAM requires a valid physical postal address in every commercial email.
+  postal_address: "YOUR_BRAND, 123 Example St, Suite 1, Anytown, ST 00000"
+
+# Sending inboxes (AgentMail inbox addresses you own). One lead always stays on one inbox.
+inboxes:
+  - inbox1@example.com
+  - inbox2@example.com
+  - inbox3@example.com
+paused_inboxes: []                # Add an inbox here to stop sending from it. Review it before unpausing.
+
+# Volume. Start low and ramp (for example 10/day per inbox in week 1, 20 in week 2, 40 after).
+daily_cap_per_inbox: 10
+send_delay_seconds: 3.3           # pause between sends (AgentMail rate limits)
+send_weekends: false
+holidays: []                      # ISO dates to skip, e.g. ["2027-01-01"]
+send_first_emails: true           # false = pause new step-1 emails but keep sending follow-ups
+
+# Follow-up cadence: days after step 1 for each step (step 1 is day 0).
+followup_offsets_days: [0, 3, 7, 14, 30]
+
+# Buyer / referral programs. Only programs with a tracked referral link may be used.
+# No link = do not send. Put your own link here; never commit it.
+programs:
+  - name: ExampleProgramA
+    referral_link: "YOUR_REFERRAL_LINK"
+    enabled: true
+  - name: ExampleProgramB
+    referral_link: "YOUR_OTHER_REFERRAL_LINK"
+    enabled: false
+
+# Lead filters
+require_verdict: QUALIFIED        # build_queue only uses leads with this hc_verdict (see qualify.py)
+blocked_local_parts: [support, help, helpdesk, service, ticket, dispatch, careers, jobs, billing, noreply, no-reply, abuse, postmaster]
+blocked_mx_hosts: [mimecast, pphosted, ppe-hosted, proofpoint, barracuda]   # security gateways: drop
+
+# Copy
+link_anchor_text: "see if {company} qualifies"   # HTML emails render the link with this text
+segments:                          # niche -> wording used in templates (edit freely)
+  field service:
+    label: "field service"
+    records: "service tickets, job notes, quotes, dispatch logs and job photos"
+    systems: "your field software (for example ServiceTitan, Housecall Pro, QuickBooks)"
+  managed it:
+    label: "managed IT"
+    records: "help-desk tickets, runbooks, KB articles and onboarding checklists"
+    systems: "your PSA (for example ConnectWise, Autotask, Halo)"
+  professional services:
+    label: "professional services"
+    records: "anonymized project files, templates, briefs and contract drafts"
+    systems: "your document management system"
+default_segment: field service
+
+# Reply triage
+suppress_domain_on_stop: true     # an opt-out suppresses the whole domain
+suppress_on_auto_reply: true      # out-of-office replies pause outreach to that address
+
+# Files (all git-ignored; keep them private)
+data_dir: data
+suppression_file: data/suppression.csv
+
+# AgentMail API (check the current AgentMail docs for the latest endpoints)
+agentmail:
+  base_url: "https://api.agentmail.to/v0"
